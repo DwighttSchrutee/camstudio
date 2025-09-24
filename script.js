@@ -7,3 +7,5 @@ btn.addEventListener("click", () => {
   menu.classList.toggle("flex");
   menu.classList.toggle("hidden");
 });
+
+// <!-----toggle finds the Element,if found,remove it,otherwise adds it----!>
