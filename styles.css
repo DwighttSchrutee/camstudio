@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@100..700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Alata&display=swap");
+
+body {
+  font-family: "Josefin Sans", sans-serif;
+}
+
+.alata {
+  font-family: "Alata", sans-serif;
+}
+
+#hero {
+  background-image: url("./img/desktop/image-hero.jpg");
+  background-size: no-repeat;
+  background-size: cover;
+}
+
+@media (max-width: 576px) {
+  #hero {
+    background-image: url("./img/mobile/image-hero.jpg");
+    background-size: center;
+  }
+}
+.btn {
+  @apply px-10 py-2 my-0 font-bold tracking-[.3em] uppercase border-2 border-black  hover:bg-black hover:text-white;
+}
+.item-container {
+  @apply flex flex-col justify-between w-full space-y-6 text-2xl text-white uppercase md:flex-row md:space-y-0 md:space-x-8;
+}
+
+.item {
+  @apply relative overflow-hidden md:w-1/4;
+}
+.item-gradient {
+  @apply absolute top-0 bottom-0 right-0 left-0 bg-gradient-to-b from-transparent to-gray-900 group-hover:from-gray-50 group-hover:to-white group-hover:opacity-70;
+}
+
+h5 {
+  @apply absolute px-6 duration-200 w-52 bottom-4 md:bottom-8 md:px-10 group-hover:scale-110 group-hover:text-black;
+}
+.hamburger {
+  @apply cursor-pointer w-6 h-6 transition-all duration-200 relative;
+}
+
+.hamburger-top,
+.hamburger-middle,
+.hamburger-bottom {
+  @apply absolute w-6 h-1 top-0 right-0 bg-[#fff] transform rotate-0 transition-all  duration-200;
+}
+
+.hamburger-middle {
+  @apply transform translate-y-2;
+}
+
+.hamburger-bottom {
+  @apply transform translate-y-4;
+}
+
+.open {
+  @apply transform rotate-90;
+}
+
+.open .hamburger-top {
+  @apply transform rotate-45 translate-y-1.5 translate-x-1.5;
+}
+
+.open .hamburger-middle {
+  @apply hidden;
+}
+
+.open .hamburger-bottom {
+  @apply transform -rotate-45 translate-y-1.5 translate-x-1.5;
+}
